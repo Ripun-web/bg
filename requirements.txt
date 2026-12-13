@@ -1,0 +1,8 @@
+
+Flask==3.0.3
+flask-cors==4.0.1
+rembg==2.0.57
+onnxruntime==1.19.2
+Pillow==10.4.0
+numpy==1.26.4
+gunicorn==23.0.0
